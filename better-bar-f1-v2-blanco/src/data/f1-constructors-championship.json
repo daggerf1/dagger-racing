@@ -3,25 +3,25 @@
     "position": 1,
     "teamId": "mercedes",
     "team": "Mercedes",
-    "points": 709
+    "points": 736
   },
   {
     "position": 2,
     "teamId": "ferrari",
     "team": "Ferrari",
-    "points": 531
+    "points": 545
   },
   {
     "position": 3,
     "teamId": "red-bull-racing",
     "team": "Red Bull Racing",
-    "points": 456
+    "points": 485
   },
   {
     "position": 4,
     "teamId": "mclaren",
     "team": "McLaren",
-    "points": 456
+    "points": 484
   },
   {
     "position": 5,
@@ -33,13 +33,13 @@
     "position": 6,
     "teamId": "alpine",
     "team": "Alpine",
-    "points": 87
+    "points": 89
   },
   {
     "position": 7,
     "teamId": "haas-f1-team",
     "team": "Haas F1 Team",
-    "points": 31
+    "points": 32
   },
   {
     "position": 8,
